@@ -1,0 +1,144 @@
+.section {
+  padding: 88px 24px;
+  background-color: var(--color-bg-soft);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 56px;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-dark);
+  margin-bottom: 12px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.6rem);
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 16px;
+  color: var(--color-text-muted);
+  margin-bottom: 16px;
+  max-width: 560px;
+}
+
+.credentials {
+  list-style: none;
+  margin-top: 28px;
+  display: grid;
+  gap: 12px;
+}
+
+.credentialItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.credentialMark {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+
+.credentialMark::before,
+.credentialMark::after {
+  content: '';
+  position: absolute;
+  background-color: var(--color-accent);
+  border-radius: 2px;
+}
+
+.credentialMark::before {
+  width: 100%;
+  height: 24%;
+  top: 38%;
+  left: 0;
+}
+
+.credentialMark::after {
+  width: 24%;
+  height: 100%;
+  left: 38%;
+  top: 0;
+}
+
+/* Hours card */
+.hoursCard {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  align-self: start;
+}
+
+.hoursTitle {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.hoursList {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.hoursRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-bg-muted);
+  font-size: 14px;
+}
+
+.hoursRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.hoursDay {
+  font-weight: 500;
+}
+
+.hoursTime {
+  color: var(--color-text-muted);
+}
+
+.hoursNote {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 860px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 56px 24px;
+  }
+}
